@@ -1,0 +1,96 @@
+---
+// Services.astro — Treatments & Services Grid
+const services = [
+  {
+    icon: '🦴',
+    title: 'Physiotherapy Treatment',
+    description: 'Specialized care for back pain, neck pain, joint pain, and musculoskeletal conditions using proven clinical techniques.',
+  },
+  {
+    icon: '🧠',
+    title: 'Neuro Rehabilitation',
+    description: 'Structured recovery programs for stroke patients and neurological conditions to restore movement and independence.',
+  },
+  {
+    icon: '🏃',
+    title: 'Sports Injury Rehab',
+    description: 'Targeted rehabilitation for sports-related injuries — get back to peak performance safely and efficiently.',
+  },
+  {
+    icon: '🦵',
+    title: 'Post-Surgical Recovery',
+    description: 'Guided post-operative recovery programs for knee replacement, hip surgery, and other orthopedic procedures.',
+  },
+  {
+    icon: '⚡',
+    title: 'Electrotherapy & Ultrasound',
+    description: 'Advanced physical therapy modalities including ultrasound, TENS, and traction for effective pain relief.',
+  },
+  {
+    icon: '🏋️',
+    title: 'Exercise Therapy',
+    description: 'Customized rehabilitation exercise programs to rebuild strength, mobility, and functional capacity.',
+  },
+  {
+    icon: '👶',
+    title: 'Pediatric Physiotherapy',
+    description: 'Gentle, specialized rehabilitation care designed for children with physical and developmental conditions.',
+  },
+  {
+    icon: '🏠',
+    title: 'Home Care Services',
+    description: 'Professional physiotherapy treatments delivered at your doorstep — ideal for patients with limited mobility.',
+  },
+];
+---
+
+<section id="services" class="py-20 md:py-28 bg-brand-light">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Section Heading -->
+    <div class="text-center mb-16 animate-on-scroll">
+      <span class="inline-block text-brand-teal font-semibold text-sm tracking-wider uppercase mb-3">Our Services</span>
+      <h2 class="font-heading font-bold text-3xl md:text-4xl lg:text-5xl text-brand-blue mb-4">
+        Conditions We Treat &<br class="hidden sm:block" /> Services We Offer
+      </h2>
+      <p class="text-brand-gray text-lg max-w-2xl mx-auto">
+        Comprehensive physiotherapy care tailored to your unique recovery needs.
+      </p>
+      <div class="w-20 h-1 bg-brand-teal mx-auto rounded-full mt-6"></div>
+    </div>
+
+    <!-- Services Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+      {services.map((service, index) => (
+        <div
+          class="animate-on-scroll group bg-white rounded-2xl p-6 border-l-4 border-brand-teal shadow-md hover:shadow-xl hover:-translate-y-2 transition-all duration-300 cursor-default"
+          style={`transition-delay: ${index * 50}ms`}
+        >
+          <!-- Icon -->
+          <div class="w-14 h-14 bg-brand-light rounded-2xl flex items-center justify-center text-2xl mb-5 group-hover:scale-110 group-hover:bg-brand-teal/10 transition-all duration-300">
+            {service.icon}
+          </div>
+
+          <!-- Title -->
+          <h3 class="font-heading font-bold text-lg text-brand-blue mb-3 group-hover:text-brand-teal transition-colors duration-300">
+            {service.title}
+          </h3>
+
+          <!-- Description -->
+          <p class="text-brand-gray text-sm leading-relaxed">
+            {service.description}
+          </p>
+        </div>
+      ))}
+    </div>
+
+    <!-- CTA below grid -->
+    <div class="text-center mt-12 animate-on-scroll">
+      <a
+        href="#appointment"
+        class="inline-flex items-center gap-2 bg-brand-blue text-white rounded-full px-8 py-4 text-base font-semibold hover:bg-blue-900 transition-all duration-300 hover:shadow-xl hover:shadow-brand-blue/25 active:scale-95"
+      >
+        <span>📅</span> Book Your Treatment
+      </a>
+    </div>
+  </div>
+</section>
