@@ -3,7 +3,7 @@
  * About.astro — Doctor Profile Section
  *
  * PROFILE IMAGE SETUP:
- * Place the doctor's photo at: /public/images/dr-karthik.jpeg
+ * Place the doctor's photo at: /public/images/dr-karthik.jpg
  *
  * Requirements for the image file:
  * - Format: JPG, JPEG, or WebP (JPEG preferred for compatibility)
@@ -43,11 +43,11 @@ const expertiseTags = [
           <!-- Photo Side -->
           <div class="relative bg-gradient-to-br from-brand-blue to-blue-900 p-8 flex flex-col items-center justify-center">
             <div class="relative">
-              <!-- ✅ FIXED: Profile Image Container — overflow-hidden prevents text/bg bleed -->
-              <div class="relative w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-white shadow-xl flex-shrink-0 bg-blue-100">
+              <!-- ✅ FIXED: Profile Image Container -->
+              <div class="relative mx-auto w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-teal-500 shadow-lg flex-shrink-0 bg-blue-100">
                 <img
-                  src="/images/dr-karthik.jpeg"
-                  alt="Dr. Karthik – Chief Physiotherapist at Sri Kavitha Physiotherapy and Rehabilitation Centre, Thanjavur"
+                  src="/images/dr-karthik.jpg"
+                  alt="Dr. Karthik – Chief Physiotherapist at Kavitha Physiotherapy and Rehabilitation Centre, Thanjavur"
                   class="w-full h-full object-cover object-center"
                   loading="eager"
                   width="160"
@@ -76,7 +76,7 @@ const expertiseTags = [
             <!-- Experience Badge -->
             <div class="mt-5 flex items-center gap-2 bg-brand-teal/20 backdrop-blur-sm rounded-full px-4 py-2">
               <svg class="w-4 h-4 text-brand-teal" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-              <span class="text-white text-sm font-medium">6 Years Experience</span>
+              <span class="text-white text-sm font-medium">8 Years Experience</span>
             </div>
           </div>
 
@@ -85,7 +85,7 @@ const expertiseTags = [
             <div class="space-y-6">
               <!-- Bio -->
               <p class="text-brand-gray leading-relaxed text-base">
-                With over 6 years of specialized experience, Dr. Karthik brings evidence-based physiotherapy
+                With over 8 years of specialized experience, Dr. Karthik brings evidence-based physiotherapy
                 techniques combined with compassionate care to every patient. His expertise spans musculoskeletal
                 rehabilitation, neurological recovery, pediatric physiotherapy, and sports injury management —
                 helping patients in Thanjavur and beyond reclaim their quality of life.

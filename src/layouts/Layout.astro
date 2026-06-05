@@ -7,7 +7,7 @@ interface Props {
 }
 
 const {
-  title = 'Sri Kavitha Physiotherapy & Rehabilitation Centre | Thanjavur',
+  title = 'Kavitha Physiotherapy and Rehabilitation Centre | Thanjavur',
   description = 'Expert physiotherapy and rehabilitation in Thanjavur. Specializing in back pain, stroke recovery, sports injuries, and pediatric physiotherapy. Book your appointment today.',
 } = Astro.props;
 
@@ -25,21 +25,21 @@ const ogImage = `${siteUrl}/images/og-image.jpg`;
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="keywords" content="physiotherapy Thanjavur, rehabilitation centre Tamil Nadu, back pain treatment, stroke recovery, sports injury physio, home physiotherapy, pediatric physiotherapy, Dr Karthik physiotherapist" />
-    <meta name="author" content="Sri Kavitha Physiotherapy and Rehabilitation Centre" />
+    <meta name="author" content="Kavitha Physiotherapy and Rehabilitation Centre" />
     <link rel="canonical" href={siteUrl} />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
+    <meta property="og:title" content="Kavitha Physiotherapy and Rehabilitation Centre | Thanjavur" />
+    <meta property="og:description" content="Trusted physiotherapy care in Thanjavur — personalized rehabilitation for pain relief, stroke recovery, sports injuries, and more." />
     <meta property="og:image" content={ogImage} />
     <meta property="og:url" content={siteUrl} />
-    <meta property="og:site_name" content="Sri Kavitha Physiotherapy" />
+    <meta property="og:site_name" content="Kavitha Physiotherapy" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={title} />
-    <meta name="twitter:description" content={description} />
+    <meta name="twitter:title" content="Kavitha Physiotherapy and Rehabilitation Centre | Thanjavur" />
+    <meta name="twitter:description" content="Trusted physiotherapy care in Thanjavur — personalized rehabilitation for pain relief, stroke recovery, sports injuries, and more." />
     <meta name="twitter:image" content={ogImage} />
 
     <!-- Favicon -->
@@ -57,11 +57,11 @@ const ogImage = `${siteUrl}/images/og-image.jpg`;
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": "MedicalBusiness",
-      "name": "Sri Kavitha Physiotherapy and Rehabilitation Centre",
+      "name": "Kavitha Physiotherapy and Rehabilitation Centre",
       "description": description,
       "url": siteUrl,
       "telephone": "+917010134369",
-      "email": "kavithaphysioclinic@gmail.com",
+      "email": "kavithaphysioclinictnj@gmail.com",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Rajaji Street, Plot No. 391 & 392, NK Rd, Kalyanasundaram Nagar, Annai Sathya Nagar",
@@ -75,20 +75,7 @@ const ogImage = `${siteUrl}/images/og-image.jpg`;
         "latitude": "10.750271989396897",
         "longitude": "79.13461107440347"
       },
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-          "opens": "09:00",
-          "closes": "22:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Sunday",
-          "opens": "09:00",
-          "closes": "14:00"
-        }
-      ],
+      "openingHours": ["Mo-Sa 10:00-21:00"],
       "medicalSpecialty": "Physiotherapy",
       "image": ogImage
     })} />
